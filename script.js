@@ -1,0 +1,9 @@
+.hidden {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity .6s ease, transform .6s ease;
+}
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
